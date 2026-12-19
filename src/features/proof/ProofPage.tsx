@@ -60,7 +60,7 @@ function ProofLedger({ nested }: { nested: boolean }) {
 
       <Band id="pf-clients" title={c.bands.clients} count={`${pad2(clientAccounts.length)} roles`} nested={nested}>
         {clientAccounts.map((a, i) => (
-          <div key={a.label} className="pf-account">
+          <div key={a.role} className="pf-account">
             <span className="pf-key" data-blank={a.logo ? undefined : ''}>
               {a.logo ? <img src={a.logo.src} alt="" width={a.logo.width} height={a.logo.height} loading="lazy" decoding="async" /> : pad2(i + 1)}
             </span>
@@ -69,7 +69,11 @@ function ProofLedger({ nested }: { nested: boolean }) {
               <p className="pg-mono">{a.label}</p>
             </div>
             <div className="pf-account__work">
-              <p>{a.work}</p>
+              <ul className="pf-responsibilities">
+                {a.responsibilities.map((point) => (
+                  <li key={point}>{point}</li>
+                ))}
+              </ul>
               <ul className="pf-tags">
                 {a.tags.map((t) => (
                   <li key={t} className="pg-mono">

@@ -27,9 +27,10 @@
   min-width: 0;
 }
 
-@container (min-width: 761px) {
+/* Leave room for role titles and their lists before adding the sticky label column. */
+@container (min-width: 900px) {
   .pf-band {
-    grid-template-columns: minmax(160px, 220px) minmax(0, 1fr);
+    grid-template-columns: clamp(160px, 17cqi, 200px) minmax(0, 1fr);
   }
   .pf-band__label {
     position: sticky;
@@ -154,17 +155,26 @@
 .pf-account__work {
   grid-column: 1 / -1;
 }
-.pf-account__work > p {
+.pf-responsibilities {
   margin: 0;
+  padding-inline-start: 1.2em;
+  list-style: disc outside;
+  text-wrap: pretty;
   color: var(--ink-2);
   font-size: 14.5px;
   line-height: 1.55;
+}
+.pf-responsibilities li + li {
+  margin-top: 6px;
+}
+.pf-responsibilities li::marker {
+  color: var(--accent-ink);
 }
 .pf-tags {
   display: flex;
   flex-wrap: wrap;
   gap: 6px;
-  margin: 9px 0 0;
+  margin: 12px 0 0;
   padding: 0;
   list-style: none;
 }
@@ -179,7 +189,8 @@
 }
 @container (min-width: 761px) {
   .pf-account {
-    grid-template-columns: 44px minmax(0, 1fr) minmax(0, 1.4fr);
+    grid-template-columns: 44px minmax(0, 1fr) minmax(0, 1.8fr);
+    align-items: start;
     gap: 20px;
   }
   .pf-account__work {
@@ -216,7 +227,7 @@
   .pf-account {
     padding: 16px 0;
   }
-  .pf-account__work > p {
+  .pf-responsibilities {
     font-size: 14px;
   }
 }

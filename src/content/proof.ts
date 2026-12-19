@@ -12,55 +12,91 @@ export const clientAccounts: ClientAccount[] = [
   {
     label: 'Upwork · 2026',
     role: 'Executive Virtual Assistant',
-    work: 'Supports the founder and creative lead of an independent media and entertainment company across production, publishing, marketing, and business development. Turns research and vendor quotes into recommendations, coordinates with partners, and follows through on approved plans.',
+    responsibilities: [
+      'Support the founder and creative lead of an independent media and entertainment company.',
+      'Coordinate production, publishing, marketing, and business development projects.',
+      'Compare vendor quotes and turn research into recommendations for the founder.',
+      'Follow up with partners and track approved tasks through completion.',
+    ],
     tags: ['Executive support', 'Project coordination', 'Business research', 'Vendor sourcing'],
   },
   {
     label: 'Upwork · 2026',
     role: 'Creative Operations Assistant',
-    work: 'Keeps recurring content-production work organized through trackers, spreadsheets, scheduling support, prep materials, checklists, and structured files so projects keep moving without details falling through the cracks.',
+    responsibilities: [
+      'Track deadlines and production schedules in shared spreadsheets.',
+      'Prepare checklists and organize files for recurring content projects.',
+      'Update task lists to reflect feedback and schedule changes.',
+    ],
     tags: ['Operations support', 'Project coordination', 'Tracking'],
   },
   {
     label: 'Upwork · 2026',
     role: 'Creative Project Assistant',
-    work: 'Organized story canon, project files, visual references, and production details for an original anime/manga IP, helping keep a growing creative project structured and easier to coordinate across writers, artists, and collaborators.',
+    responsibilities: [
+      'Organized character files and visual references for an original anime and manga project.',
+      'Checked scripts against story timelines and flagged inconsistencies.',
+      'Prepared production notes and checklists for writers and artists.',
+    ],
     tags: ['Project support', 'File organization', 'Content coordination'],
   },
   {
     label: 'Upwork · 2026',
     role: 'SaaS Product Technical Writer',
-    work: 'Created and maintained internal and client-facing SaaS documentation, including help center articles, product guides, release notes, and knowledge-base content, while organizing documentation in Airtable to keep product information structured and current.',
+    responsibilities: [
+      'Wrote help articles, product guides, and release notes for SaaS users.',
+      'Kept internal and customer-facing documentation up to date.',
+      'Tracked article status and organized the knowledge base in Airtable.',
+    ],
     tags: ['SaaS documentation', 'Help center articles', 'Knowledge base', 'Airtable'],
   },
   {
     label: 'Upwork · 2026',
     role: 'Virtual Assistant – Administrative Support',
-    work: 'Provided administrative and design support for a growing business, helping organize assigned work, prepare client-facing materials, and keep active deliverables moving through completion and handoff.',
+    responsibilities: [
+      'Organized assigned tasks and files for a growing business.',
+      'Designed client materials in Canva and prepared final files for handoff.',
+    ],
     tags: ['Virtual assistance', 'Administrative support', 'Canva'],
   },
   {
     label: 'Yempo Solutions · 2024',
     role: 'Technical Writer – Document Management & ISO Compliance',
-    work: 'Supports document management and process consistency by maintaining controlled documentation, coordinating updates, documenting changing workflows, and supporting ISO-aligned documentation practices across teams.',
+    responsibilities: [
+      'Maintain controlled documents in Confluence and register document IDs in Airtable.',
+      'Track requests in Jira and coordinate document reviews across teams.',
+      'Update procedures as workflows change to support ISO 9001 compliance.',
+    ],
     tags: ['Technical writing', 'Document management', 'ISO compliance'],
   },
   {
     label: 'Concentrix · 2023–2024',
     role: 'Knowledge Base Technical Writer',
-    work: 'Managed and maintained a large internal knowledge base, including 100+ articles in one role, while coordinating content reviews, approvals, and updates with stakeholders to keep information accurate and usable.',
+    responsibilities: [
+      'Maintained 100+ articles in an internal knowledge base.',
+      'Coordinated content reviews and approvals with subject matter experts.',
+      'Updated instructions to reflect changes in team processes.',
+    ],
     tags: ['Knowledge base', 'Technical writing', 'Content governance'],
   },
   {
     label: 'RT Lawrence · 2021–2023',
     role: 'Document Specialist & Product Team Coordinator',
-    work: 'Created software manuals, installation guides, training materials, and documentation standards while coordinating a nine-person team’s day-to-day tasks and helping work move between product, development, QA, and documentation teams.',
+    responsibilities: [
+      'Wrote software manuals, installation guides, and training materials.',
+      'Developed documentation standards for the team.',
+      'Coordinated daily tasks for a nine-person team across product, development, QA, and documentation.',
+    ],
     tags: ['Documentation', 'Software manuals', 'Team coordination', 'Administrative support'],
   },
   {
     label: 'Freelance · 2017–2021',
     role: 'Freelance Writer & Editor',
-    work: 'Supported client projects through research, writing, editing, and organized delivery, building the communication and attention-to-detail foundation I now bring to documentation and operations work.',
+    responsibilities: [
+      'Researched topics and wrote content based on client briefs.',
+      'Edited drafts for clarity and proofread the final copy.',
+      'Organized revisions and delivered finished work to clients.',
+    ],
     tags: ['Content writing', 'Editing', 'Client support'],
   },
 ]
