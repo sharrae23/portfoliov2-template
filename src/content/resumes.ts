@@ -42,15 +42,15 @@ export const resumes: ResumeData[] = [
     ],
     experience: [
       {
-        title: 'Research & Operations Coordinator',
+        title: 'Executive Virtual Assistant',
         company: 'Upwork',
         year: '2026',
         bullets: [
-          'Support multiple creative projects through structured online research, source gathering, comparison sheets, databases, project tracking, and recurring administrative work.',
-          'Organize findings into concise, review-ready summaries with source links, dates, costs, policies, limitations, and recommended next actions.',
-          'Maintain project tasks, statuses, deadlines, links, and completion notes in Asana.',
-          'Update Notion pages, Google Sheets, trackers, research folders, and project databases.',
-          'Prepare comparison sheets, checklists, forms, first-pass operational documents, and organized action items.',
+          'Support the founder and creative lead of an independent media and entertainment company across business operations, production, publishing, marketing, and business development.',
+          'Manage deadlines in Asana, coordinate with external partners, and follow up on approved actions.',
+          'Verify sources, research competitors and prospects, and prepare briefs with recommendations for the founder.',
+          'Compare vendor quotes, research travel and event costs, and track expenses.',
+          'Draft outreach emails, document workflows, and maintain trackers in Notion and Google Sheets.',
         ],
       },
       {
