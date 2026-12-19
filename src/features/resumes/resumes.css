@@ -169,6 +169,10 @@
   padding-left: 1.15rem;
 }
 
+.rs-role ul {
+  list-style: disc outside;
+}
+
 .rs-role li,
 .rs-credentials li {
   color: var(--ink-2);
@@ -176,7 +180,10 @@
   line-height: 1.55;
 }
 
-.rs-role li::marker,
+.rs-role li::marker {
+  color: var(--accent-ink);
+}
+
 .rs-credentials li::marker {
   color: var(--accent-deep);
 }
