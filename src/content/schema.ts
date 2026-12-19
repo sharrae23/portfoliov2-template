@@ -162,7 +162,7 @@ export type WorkItem = {
 export type ClientAccount = {
   label: string
   role: string
-  work: string
+  responsibilities: string[]
   tags: string[]
   logo?: Image
 }
