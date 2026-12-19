@@ -6,6 +6,13 @@
 [build.environment]
   NODE_VERSION = "22"
 
+# Serve the new card to clients still requesting the original template preview.
+[[redirects]]
+  from = "/og-image.png"
+  to = "/mary-sharra-portfolio.jpg"
+  status = 301
+  force = true
+
 [[redirects]]
   from = "/*"
   to = "/index.html"
