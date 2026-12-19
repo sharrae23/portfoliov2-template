@@ -11,9 +11,9 @@ export const proofPage = {
 export const clientAccounts: ClientAccount[] = [
   {
     label: 'Upwork · 2026',
-    role: 'Research & Operations Coordinator',
-    work: 'Supports multiple creative projects through structured research, source gathering, comparison sheets, project tracking, file organization, and recurring administrative work, turning scattered information into review-ready materials that make decisions easier and reduce manual follow-up.',
-    tags: ['Research support', 'Operations support', 'Project coordination', 'Asana + Notion'],
+    role: 'Executive Virtual Assistant',
+    work: 'Supports the founder and creative lead of an independent media and entertainment company across production, publishing, marketing, and business development. Turns research and vendor quotes into recommendations, coordinates with partners, and follows through on approved plans.',
+    tags: ['Executive support', 'Project coordination', 'Business research', 'Vendor sourcing'],
   },
   {
     label: 'Upwork · 2026',
